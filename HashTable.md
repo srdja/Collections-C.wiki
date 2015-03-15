@@ -21,7 +21,8 @@ config.key_compare = CMP_INT;
 ```
 where `hash` is the hash function, `key_length` is the length of the key in bytes and `key_compare` is the key comparator function. 
   
- - Pointers themselves can also be used as keys by setting `POINTER_HASH` `KEY_LENGTH_POINTER` and `CMP_POINTER` 
+ - Pointers themselves can also be used as keys by setting `POINTER_HASH` `KEY_LENGTH_POINTER` and `CMP_POINTER`. 
+    
 Now that we have to config object set, we can pass it to the constructor function
 ```c
 HashTable *table = hashtable_new_conf(&config);
