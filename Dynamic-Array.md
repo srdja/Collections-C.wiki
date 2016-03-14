@@ -60,3 +60,6 @@ array_add_at(ar, "bar", 1);
 // This will replace "foo" with "baz"
 array_replace_at(ar, "baz", 0);
 ```
+
+#### Removing elements
+ 
